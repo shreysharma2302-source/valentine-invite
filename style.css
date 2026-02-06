@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+
+  /* Your new background image */
+  background: url("Checker Wallpaper.jpg") no-repeat center center/cover;
+
+  height: 100vh;
+  overflow: hidden;
+}
+
+.invite {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  text-align: center;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(8px);
+
+  padding: 30px;
+  border-radius: 22px;
+  width: 360px;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  font-size: 30px;
+  color: #ff3b6b;
+  margin-bottom: 10px;
+}
+
+.countdownTitle {
+  font-size: 14px;
+  color: #444;
+  margin-top: 10px;
+}
+
+#countdown {
+  font-size: 22px;
+  font-weight: bold;
+  color: #d7263d;
+  margin: 10px 0 15px 0;
+}
+
+#message {
+  font-size: 17px;
+  color: #333;
+  margin-bottom: 18px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 12px 22px;
+  font-size: 16px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+#yesBtn {
+  background: #ff3b6b;
+  color: white;
+}
+
+#yesBtn:hover {
+  transform: scale(1.08);
+}
+
+#noBtn {
+  background: #ddd;
+}
+
+#noBtn:hover {
+  filter: brightness(0.95);
+}
+
+#musicBtn {
+  width: 100%;
+  background: #111;
+  color: white;
+  font-size: 15px;
+}
+
+#musicBtn:hover {
+  transform: scale(1.03);
+}
+
+/* Floating hearts */
+.heart {
+  position: absolute;
+  font-size: 22px;
+  animation: floatUp 6s linear forwards;
+  opacity: 0.9;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-900px) scale(1.6);
+    opacity: 0;
+  }
+}
+/* Smooth fade-in for invite card */
+.invite {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+/* Confetti styling */
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 14px;
+  background: red;
+  opacity: 0.9;
+  border-radius: 4px;
+  animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(900px) rotate(720deg);
+    opacity: 0;
+  }
+}
